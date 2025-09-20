@@ -142,7 +142,7 @@ sha512sum debian-12.12.0-amd64-DVD-1.iso
 
 ---
 
-4. **Configure the keyboard layout(American English).**
+4. **Configure the keyboard layout (American English).**
 
 <img width="800" height="600" alt="4" src="https://github.com/user-attachments/assets/a007a36a-131e-4f1a-818b-18b46893c89c" />
 
@@ -166,93 +166,105 @@ sha512sum debian-12.12.0-amd64-DVD-1.iso
 
 ---
 
-8. **Enter `xuser` as a username for your account.**
+8. **Create new user with `xuser` as a Full name for new user.**
 
 <img width="800" height="600" alt="8" src="https://github.com/user-attachments/assets/a127c78e-d759-4bb6-8846-1bce75e6c264" />
 
 ---
 
-9. **Enter `projectx` as a password for your new user account.**
+9. **Enter `xuser` as a username for your account.**
 
 <img width="800" height="600" alt="9" src="https://github.com/user-attachments/assets/e76e88d4-9115-43ef-88b0-b0d2f85b60ce" />
 
 ---
 
-10. **Select Eastern to configure the clock.**  
-    *Note that you can change your time zone later*
-
+10. **Enter `projectx` as a password for your new user account.**  
+    
 <img width="800" height="600" alt="10" src="https://github.com/user-attachments/assets/920787b3-15a1-4abf-8b32-f1e32d933be5" />
 
 ---
 
-11. **Choose Guided-use entire disk as a Partition method.**
+11. **Select Eastern to configure the clock.**  
+*Note that you can change your time zone later*
 
 <img width="800" height="600" alt="11" src="https://github.com/user-attachments/assets/861c2b45-23c5-4af8-a6ed-8900ada503cc" />
 
 ---
 
-12. **Select partition disk and continue.**
+12. **Choose Guided Partitioning.**
 
 <img width="800" height="600" alt="12" src="https://github.com/user-attachments/assets/6f56307b-2442-475c-b103-cb0b3e319eb8" />
 
 ---
 
-13. **Slect All files in one partition (recommended for new users).**
+13. **Choose Guided-use entire disk as a Partition method.**
 
 <img width="800" height="600" alt="13" src="https://github.com/user-attachments/assets/47aa7c5d-c29e-401a-8bed-3807bfa16963" />
 
 ---
 
-14. **Click continue to Finish partitioning and write changes to disk.**
+14. **Select partition disk and continue.**
 
 <img width="800" height="600" alt="14" src="https://github.com/user-attachments/assets/56709ef6-22c6-4e4d-b563-02ec960a58fb" />
 
 ---
 
-15. **Choose `yes` and continue.**
+15. **Slect All files in one partition (recommended for new users).**
 
 <img width="800" height="600" alt="15" src="https://github.com/user-attachments/assets/cadb72b2-7bc7-4e3a-846a-177606a33173" />
 
 ---
 
-16. **Choose `No` and continue.**
+16. **Click continue to Finish partitioning and write changes to disk.**
 
 <img width="800" height="600" alt="16" src="https://github.com/user-attachments/assets/20c2aaf2-1571-442e-aba9-b64a2c699e96" />
 
 ---
 
-17. **Select `No` to don't use a network mirror.**
+17. **Choose `yes` and continue.**
 
 <img width="800" height="600" alt="17" src="https://github.com/user-attachments/assets/ce4410e5-0cca-4373-b3e2-ce6a24203549" />
 
 ---
 
-18. **No for Participate in the package usage survey.**
+18. **Choose `No` and continue.**
 
 <img width="800" height="600" alt="18" src="https://github.com/user-attachments/assets/fd1e2ab2-2802-479b-8b17-366764de00c6" />
 
 ---
 
-19. **For Software selection choose `SSH server` and `standard system utilities`.**
+19. **Select `No` to don't use a network mirror.**
 
 <img width="800" height="600" alt="19" src="https://github.com/user-attachments/assets/dda3202b-c436-44b3-9738-94a58c0c7a0c" />
 
 ---
 
-20. **`Yes` for install the GRUB boot loader.**
+20. **No for Participate in the package usage survey.**
 
 <img width="800" height="600" alt="20" src="https://github.com/user-attachments/assets/0ab95487-2631-433d-9656-9294f14d039d" />
 
 ---
 
-21. **Install the GRUB boot loader to selected drive.**
+21. **For Software selection choose `SSH server` and `standard system utilities`.**
 
 <img width="800" height="600" alt="21" src="https://github.com/user-attachments/assets/5978a617-4258-47d0-945f-b02bf0d838f9" />
 
 ---
 
-22. **Click Continue to finish the installation.**
+22. **`Yes` for install the GRUB boot loader.**
 
 <img width="800" height="600" alt="22" src="https://github.com/user-attachments/assets/897307af-af40-4f6c-9e61-631f587e034b" />
+
+---
+
+23. **Install the GRUB boot loader to selected drive.**
+
+<img width="800" height="600" alt="23" src="https://github.com/user-attachments/assets/4e8738d6-fd16-4685-8014-2c8ab41fd51c" />
+
+---
+
+24. **Click Continue to finish the installation.**
+
+<img width="800" height="600" alt="24" src="https://github.com/user-attachments/assets/10d34fdb-df1b-4f00-8405-0d4b60a523fa" />
 
 ---
