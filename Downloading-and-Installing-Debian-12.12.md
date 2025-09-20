@@ -113,7 +113,7 @@ sha512sum debian-12.12.0-amd64-DVD-1.iso
 
 #### **Installing Debian 12.12 (Bookworm)**
 
-##### For this process will use [**Oracle VirtualBox** ](https://www.virtualbox.org/ "Oracle VirtualBox")the Powerful open source virtualization.
+##### For this process will use [**Oracle VirtualBox** ](https://www.virtualbox.org/ "Oracle VirtualBox") the Powerful open source virtualization.
 
 ##### **Configure VirtualBox settings**
 
