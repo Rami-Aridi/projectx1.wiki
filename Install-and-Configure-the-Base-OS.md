@@ -1,4 +1,4 @@
-### **About Debian 12**
+# **About Debian 12**
 
 Debian 12, codenamed "Bookworm," is a free, stable, and versatile GNU/Linux-based operating system released on June 10, 2023. It serves as a reliable foundation for many other Linux distributions and offers a wide variety of desktop environments for users to choose from, such as the default GNOME. Key features include the Linux kernel 6.1, updated applications, and the inclusion of non-free firmware in installation media for better hardware compatibility.
 
@@ -42,7 +42,7 @@ Debian 12, codenamed "Bookworm," is a free, stable, and versatile GNU/Linux-base
 - **Customizable:**  
     Users can select different desktop environments and utilize resources like Flatpak to access newer application versions, catering to individual preferences.
 
-# System Requirements for Debian 12.12
+## System Requirements for Debian 12.12
 
 ### **General System Requirements**
 
@@ -76,7 +76,7 @@ For a more realistic experience on modern hardware, especially with a graphical 
 - **Swap:** The installer can use swap space, which enables the system to run with less RAM.
 - **Low-memory mode:** The installer has features to automatically enable low-memory tricks on systems with less memory.
 
-> ### **Our Project System Requirements**
+> ### **Project System Requirements**
 
 - **RAM:** 4 GB
 - **Disk Space:** 80 GB
