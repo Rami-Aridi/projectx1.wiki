@@ -122,6 +122,8 @@ sha512sum debian-12.12.0-amd64-DVD-1.iso
 - **Extended Features:** Enable PAE/NX
 - **Network:** Bridge Adapter
 
+> This method isolates the environment and simplifies updates/backups.
+
 ---
 
 1\. **After booting , select the Graphical Install option.**
