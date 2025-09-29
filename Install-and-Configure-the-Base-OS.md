@@ -86,11 +86,11 @@ For a more realistic experience on modern hardware, especially with a graphical 
 
 #### **Downloading Debian 12.12 (Bookworm) ISO image**
 
-1. **Go to the official** [Debian website](https://www.debian.org/ "Debian Download Link"). Find and download an appropriate Debian 12.12 ISO image file for your system's architecture (e.g., amd64 for 64-bit Intel/AMD processors). Or click the link to download Debian 12.12 ISO from official Debian archive [https://cdimage.debian.org/cdimage/archive/](https://cdimage.debian.org/cdimage/archive/ "Debian Archive")
+1. **Go to the official** [Debian website](https://www.debian.org/ "Debian Download Link"). Find and download an appropriate Debian 12.12 ISO image file for your system's architecture (e.g., amd64 for 64-bit Intel/AMD processors). Or click the link to download Debian 12.12 ISO from the official Debian archive [https://cdimage.debian.org/cdimage/archive/](https://cdimage.debian.org/cdimage/archive/ "Debian Archive")
 
 ---
 
-2. **Downlod The checksum files:** SHA256SUMS and SHA512SUMS in the directories with the ISO images like the one for amd64 netinst can be verified by help of the PGP signature files SHA256SUMS.sign and SHA512SUMS.sign
+2. **Download The checksum files:** SHA256SUMS and SHA512SUMS in the directories with the ISO images like the one for amd64 netinst can be verified by help of the PGP signature files SHA256SUMS.sign and SHA512SUMS.sign
 
 ---
 
@@ -105,7 +105,7 @@ sha512sum debian-12.12.0-amd64-DVD-1.iso
 ---
 
 4. **Create a Bootable USB Drive:** Download and install a bootable USB creation tool such as Rufus (for Windows) or Balena Etcher (for Windows, macOS, and Linux) .  
-    Insert a USB drive and use the chosen tool to "burn" the downloaded ISO image onto the USB, making it bootable.
+    Insert a USB drive and use the chosen tool to burn the downloaded ISO image onto the USB, making it bootable.
 
 > **Skip step no. 4 if you prefer to install on virtual environment.**
 
@@ -156,7 +156,7 @@ sha512sum debian-12.12.0-amd64-DVD-1.iso
 
 ---
 
-6. **Keep Domain name blank and continue.**
+6. **Keep domain name blank and continue.**
 
 <img width="800" height="600" alt="6" src="https://github.com/user-attachments/assets/c9f57d41-ca95-451f-aec0-f1a937a4d2d9" />
 
@@ -168,13 +168,13 @@ sha512sum debian-12.12.0-amd64-DVD-1.iso
 
 ---
 
-8. **Create new user with `xuser` as a Full name for new user.**
+8. **Create new user with `xuser` as a Full name for your new user.**
 
 <img width="800" height="600" alt="8" src="https://github.com/user-attachments/assets/a127c78e-d759-4bb6-8846-1bce75e6c264" />
 
 ---
 
-9. **Enter `xuser` as a username for your account.**
+9. **Enter `xuser` as a username for your account and click ‘Continue’.**
 
 <img width="800" height="600" alt="9" src="https://github.com/user-attachments/assets/e76e88d4-9115-43ef-88b0-b0d2f85b60ce" />
 
